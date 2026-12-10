@@ -1,0 +1,16 @@
+[Version]
+Signature="$Windows NT$"
+Class=System
+Provider="Casper Excalibur Community"
+
+[Excalibur.WMI]
+WMIInterface = {644C5791-B7B0-4123-A90B-E93876E0DAAD},1,WMIAllowUsersAndService
+
+[WMIAllowUsersAndService]
+security = "O:BAG:BAD:(A;;GA;;;SY)(A;;GA;;;BA)(A;;GA;;;LS)(A;;GA;;;AU)"
+
+[Excalibur.WMI.Uninstall]
+WMIInterface = {644C5791-B7B0-4123-A90B-E93876E0DAAD},1,WMIAdminOnly
+
+[WMIAdminOnly]
+security = "O:BAG:BAD:(A;;GA;;;SY)(A;;GA;;;BA)"

@@ -1,0 +1,11 @@
+# Compiled binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.bin
+*.a
+*.lib
+*.pdb
